@@ -12,6 +12,7 @@ function App() {
             <Header/>
             <Routes>
                 <Route path="/" element={<HomePage />} />
+                <Route path="/Rick-and-Morty-API/" element={<HomePage />} />
                 <Route path="/characters" element={<CharacterPage />} />
                 <Route path="/characters/:id" element={<Character />} />
                 <Route path="/locations" element={<LocationPage />} />

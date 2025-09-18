@@ -1,7 +1,7 @@
 {
   "name": "rick-and-morty",
-  "private": true,
   "homepage": "https://MariaSemenovaDev.github.io/Rick-and-Morty-API",
+  "private": true,
   "version": "0.0.0",
   "type": "module",
   "scripts": {
